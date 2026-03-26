@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Mono&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <div class="wrap">
+        <!-- NAV -->
+        <header class="navbar">
+            <div class="nav-brand">
+                <a href="inddex.html" class="nav-logo">y</a>
+                <div class="nav-text">
+                    <strong>Ya Ra</strong>
+                    <span>Front-End Developer</span>
+                </div>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                ☰
+            </button>
+
+            <nav class="nav-links">
+                <a href="index.html" class="active me-3">Home</a>
+                <a href="about.html" class="me-3">About</a>
+                <a href="skills.html" class="me-3">Skills</a>
+                <a href="projects.html" class="me-3">Projects</a>
+                <a href="services.html" class="me-3">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="toggleTheme" aria-pressed="false">
+                    ☀
+                </button>
+            </div>
+        </header>
+
+        <!-- HERO -->
+        <section id="home" class="hero" aria-labelledby="hero-title">
+            <!-- particles canvas -->
+            <canvas id="particles" style="position: absolute; inset: 0; z-index: 0; pointer-events: none"></canvas>
+
+            <div class="panel hero-left reveal" style="z-index: 2">
+                <div class="kicker">Frontend • Design • Data</div>
+                <h1 id="typedHeading" aria-live="polite" style="margin-bottom: 12px">
+                    Hi — I'm <span class="accent">Ya Ra</span>
+                </h1>
+                <p class="lead">
+                    I build fast, accessible front-end interfaces and combine strong
+                    data-structure thinking with polished visuals (Photoshop &
+                    Illustrator). Currently focusing on Front-End & Databases.
+                </p>
+
+                <div class="cta-row">
+                    <a class="btn" href="projects.html">View Projects</a>
+                    <a class="btn ghost" href="#contact">Hire Me</a>
+                </div>
+                <div class="meta">
+                    I reside in Egypt • Available for freelance & remote
+                </div>
+            </div>
+
+            <aside class="panel profile reveal" style="z-index: 2">
+                <div class="profile" role="group" aria-label="Profile">
+                    <div class="avatar" id="avatar" title="Click to replay">
+                        <img src="img/Screenshot (124).png" width="100" height="100" alt="yara Profile Picture" />
+                    </div>
+                    <div style="font-weight: 800; font-size: 18px">Ya Ra</div>
+                    <div class="role small-muted">Front-End Developer</div>
+
+                    <div class="pills" style="margin-top: 10px">
+                        <div class="pill">HTML</div>
+                        <div class="pill">CSS</div>
+                        <div class="pill">JavaScript</div>
+                        <div class="pill">BootStrap</div>
+                        <div class="pill">Tailwind</div>
+                        <div class="pill">Wordpress</div>
+                        <div class="pill">DataBase(Basics)</div>
+                    </div>
+
+                    <div style="margin-top: 14px">
+                        <div style="display: flex; gap: 10px; justify-content: center">
+                            <a class="btn ghost" href="#contact">Contact</a>
+                            <button class="btn" onclick="openModal('quickContact')">
+                                Quick Msg
+                            </button>
+                        </div>
+                        <small class="small-muted" style="display: block; margin-top: 8px">Click avatar to replay hero
+                            animation</small>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <!--cursor-->
+        <div class="cursor">
+            <div class="cursor-dot"></div>
+        </div>
+        <section id="skills" class="section reveal" aria-labelledby="skills-title">
+            <section id="services" class="py-5">
+                <div class="container">
+                    <div class="text-center mb-5">
+                        <h6 class="services-badge">What I Offer</h6>
+                        <h2 class="display-5 fw-bold section-title">My Special Services</h2>
+                        <div class="title-line mx-auto"></div>
+                    </div>
+
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-4">
+                            <div class="service-card card-cyan">
+                                <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                                <h3>Responsive Web Design</h3>
+                                <p>Transforming designs into functional, high-performance websites that work perfectly
+                                    across all devices and screens.</p>
+                                <ul class="service-list">
+                                    <li><i class="fas fa-check"></i> Modern UI/UX Design</li>
+                                    <li><i class="fas fa-check"></i> Bootstrap 5 Layouts</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4">
+                            <div class="service-card card-purple featured-service">
+                                <div class="service-icon"><i class="fab fa-node-js"></i></div>
+                                <h3>Web Logic & APIs</h3>
+                                <p>Building robust back-end logic and integrating data using JavaScript and Node.js for
+                                    a seamless user experience.</p>
+                                <ul class="service-list">
+                                    <li><i class="fas fa-check"></i> Scalable Clean Code</li>
+                                    <li><i class="fas fa-check"></i> Data Handling & Logic</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4">
+                            <div class="service-card card-pink">
+                                <div class="service-icon"><i class="fas fa-draw-polygon"></i></div>
+                                <h3>Technical Drawing</h3>
+                                <p>Providing high-precision 2D engineering layouts and technical designs using AutoCAD
+                                    for various projects.</p>
+                                <ul class="service-list">
+                                    <li><i class="fas fa-check"></i> Precision Engineering</li>
+                                    <li><i class="fas fa-check"></i> CAD Documentation</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section id="skills" class="section reveal" aria-labelledby="skills-title">
+            <section id="services-modern" class="py-5">
+                <div class="container">
+                    <div class="text-center mb-1">
+                        <h2 class="display-4 fw-bold section-title">Core Services</h2>
+                        <p class="text-white">High-End Solutions for Web & Design</p>
+                    </div>
+
+                    <div class="services-list">
+                        <div class="service-row-item">
+                            <div class="row align-items-center">
+                                <div class="col-md-1">
+                                    <span class="service-index">01</span>
+                                </div>
+                                <div class="col-md-4">
+                                    <h3 class="service-title">Front-End Architecture</h3>
+                                </div>
+                                <div class="col-md-5">
+                                    <p class="service-desc">Building pixel-perfect, responsive interfaces using HTML,
+                                        CSS, and Bootstrap 5.</p>
+                                </div>
+                                <div class="col-md-2 text-end">
+                                    <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+                                </div>
+                            </div>
+                            <div class="service-reveal-img">
+                                <i class="fas fa-code"></i>
+                            </div>
+                        </div>
+
+                        <div class="service-row-item">
+                            <div class="row align-items-center">
+                                <div class="col-md-1">
+                                    <span class="service-index">02</span>
+                                </div>
+                                <div class="col-md-4">
+                                    <h3 class="service-title">Back-End Solutions</h3>
+                                </div>
+                                <div class="col-md-5">
+                                    <p class="service-desc">Scalable logic and data management with Node.js and modern
+                                        JavaScript (ES6+).</p>
+                                </div>
+                                <div class="col-md-2 text-end">
+                                    <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+                                </div>
+                            </div>
+                            <div class="service-reveal-img">
+                                <i class="fab fa-node-js"></i>
+                            </div>
+                        </div>
+
+                        <div class="service-row-item">
+                            <div class="row align-items-center">
+                                <div class="col-md-1">
+                                    <span class="service-index">03</span>
+                                </div>
+                                <div class="col-md-4">
+                                    <h3 class="service-title">AutoCAD Precision</h3>
+                                </div>
+                                <div class="col-md-5">
+                                    <p class="service-desc">Technical engineering drawings and 2D layouts with
+                                        professional accuracy.</p>
+                                </div>
+                                <div class="col-md-2 text-end">
+                                    <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+                                </div>
+                            </div>
+                            <div class="service-reveal-img">
+                                <i class="fas fa-drafting-compass"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section id="contact" class="section reveal">
+            <div class="section-header">
+                <div>
+                    <div class="section-title mt-5">Contact</div>
+                    <div class="section-sub">Let's get in touch</div>
+                </div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="form panel">
+                    <form id="contactForm" onsubmit="submitForm(event)">
+                        <label class="small-muted">Your Name</label>
+                        <input name="name" placeholder="Full Name" required class="input" />
+
+                        <label class="small-muted">Your Email</label>
+                        <input name="email" type="email" placeholder="Name@gmail.com" required class="input" />
+
+                        <label class="small-muted">Subject</label>
+                        <input name="subject" placeholder="Project / Message" class="input" />
+
+                        <label class="small-muted">Message</label>
+                        <textarea name="message" placeholder="Write a brief message" required class="input"></textarea>
+
+                        <div style="
+                  display: flex;
+                  gap: 10px;
+                  align-items: center;
+                  margin-top: 8px;
+                ">
+                            <button class="btn" type="submit">Send Message</button>
+                            <button class="btn ghost" type="button" onclick="fillFake()">
+                                Fill Fake Data
+                            </button>
+                        </div>
+
+                        <small class="small-muted" style="display: block; margin-top: 8px">This is a demo preview —
+                            replace with
+                            EmailJS / backend to send
+                            real messages.</small>
+                    </form>
+                </div>
+
+                <aside class="panel" aria-labelledby="contact-info">
+                    <h5 id="contact-info" class="text-center">Contact Info</h5>
+                    <p class="small-muted">
+                        <strong>Email:</strong> frythkaa@gmail.com
+                    </p>
+                    
+                    <p class="small-muted"><strong>Address:</strong> Egypt</p>
+
+                    <div style="margin-top: 12px">
+                        <h5 class="text-center">Social</h5>
+
+                        <div class="row" style="
+                margin-top: 8px;
+                display: flex;
+                gap: 8px;
+                justify-content: center;
+                ">
+                            <a class="pill" href="https://github.com/frythkaa-sys" target="_blank"
+                                rel="noopener">GitHub</a>
+                            <a class="pill"
+                                href="https://www.linkedin.com/in/yara-shaheen-05a327376?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                                target="_blank" rel="noopener">LinkedIn</a>
+                            <a class="pill"
+                                href="https://wa.me/201016025320?text=Hi%20Yara!%20I've%20seen%20your%20impressive%20portfolio%20and%20I'd%20love%20to%20discuss%20a%20project%20together."
+                                target="_blank" rel="noopener">WhatsApp</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+        <footer class="perfect-footer">
+            <div class="footer-line"></div>
+            <div class="footer-wrap">
+                <p>Designed & Built by <span>Ya Ra</span> &copy; 2026</p>
+            </div>
+            <div class="footer-container">
+                <div class="footer-social-links">
+                    <a href="https://github.com/frythkaa-sys" target="_blank" title="GitHub"><i
+                            class="fab fa-github me-4"></i></a>
+                    <a href="https://www.linkedin.com/in/yara-shaheen-05a327376?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                        target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in me-4"></i></a>
+                    
+                    <a href="frythkaa@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+        </footer>
+
+
+    </div>
+    </div>
+
+
+    <!-- MODAL / LIGHTBOX -->
+    <div id="modal" class="modal" onclick="closeModal(event)" aria-hidden="true">
+        <div class="box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <div id="modalContent"></div>
+            <div style="text-align: right; margin-top: 12px">
+                <button class="btn ghost" onclick="closeModal()">Close</button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="js/main.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

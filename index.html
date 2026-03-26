@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <!-- Meta Tags -->
+  <title>YARA</title>
+  <meta name="description" content="yara | Front-End Developer — portfolio, projects, skills, contact" />
+  <meta name="author" content="yara" />
+  <meta name="keywords" content="Frontend Developer, Portfolio, Web Development, UI/UX, HTML, CSS, JavaScript, React" />
+  <meta property="og:title" content="yara - Front-End Developer" />
+  <meta property="og:description" content="Portfolio of yara | Front-End Developer" />
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Structured Data -->
+
+</head>
+
+<body>
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="spinner"></div>
+  </div>
+
+  <div class="wrap">
+    <!-- NAV -->
+    <header class="navbar">
+      <div class="nav-brand">
+        <a href="index.html" class="nav-logo">y</a>
+        <div class="nav-text">
+          <strong>Ya Ra</strong>
+          <span>Front-End Developer</span>
+        </div>
+      </div>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+        ☰
+      </button>
+
+      <nav class="nav-links">
+        <a href="index.html" class="active me-3">Home</a>
+        <a href="about.html" class="me-3">About</a>
+        <a href="skills.html" class="me-3">Skills</a>
+        <a href="projects.html" class="me-3">Projects</a>
+        <a href="services.html" class="me-3">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="toggleTheme" aria-pressed="false">
+          ☀
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <!-- particles canvas -->
+      <canvas id="particles" style="position: absolute; inset: 0; z-index: 0; pointer-events: none"></canvas>
+
+      <div class="panel hero-left reveal" style="z-index: 2">
+        <div class="kicker">Frontend • Design • Data</div>
+        <h1 id="typedHeading" aria-live="polite" style="margin-bottom: 12px">
+          Hi — I'm <span class="accent">Ya Ra</span>
+        </h1>
+        <p class="lead">
+          I build fast, accessible front-end interfaces and combine strong
+          data-structure thinking with polished visuals (Photoshop &
+          Illustrator). Currently focusing on Front-End & Databases.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn" href="projects.html">View Projects</a>
+          <a class="btn ghost" href="#contact">Hire Me</a>
+        </div>
+        <div class="meta">
+          I reside in Egypt • Available for freelance & remote
+        </div>
+      </div>
+
+      <aside class="panel profile reveal" style="z-index: 2">
+        <div class="profile" role="group" aria-label="Profile">
+          <div class="avatar" id="avatar" title="Click to replay">
+            <img src="img/Screenshot (124).png" width="100" height="100" alt="yara Profile Picture" />
+          </div>
+          <div style="font-weight: 800; font-size: 18px">Ya Ra</div>
+          <div class="role small-muted">Front-End Developer</div>
+
+          <div class="pills" style="margin-top: 10px">
+            <div class="pill">HTML</div>
+            <div class="pill">CSS</div>
+            <div class="pill">JavaScript</div>
+            <div class="pill">BootStrap</div>
+            <div class="pill">Tailwind</div>
+            <div class="pill">Wordpress</div>
+            <div class="pill">DataBase(Basics)</div>
+          </div>
+
+          <div style="margin-top: 14px">
+            <div style="display: flex; gap: 10px; justify-content: center">
+              <a class="btn ghost" href="#contact">Contact</a>
+              <button class="btn" onclick="openModal('quickContact')">
+                Quick Msg
+              </button>
+            </div>
+            <small class="small-muted" style="display: block; margin-top: 8px">Click avatar to replay hero
+              animation</small>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section reveal" aria-labelledby="about-title">
+      <div class="section-header">
+        <div>
+          <div class="section-title mt-3">About Me</div>
+          <div class="section-sub">Short story — motivation & focus</div>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div>
+          <p class="about">
+            Hello — I'm <strong>Ya Ra</strong>. I study programming and
+            specialize in front-end development. I enjoy translating UI/UX
+            mockups to working sites, optimizing interactions, and solving
+            algorithmic problems using efficient data structures. My goal is
+            to grow into Full-Stack.
+          </p>
+          <p class="small-muted">
+            I prototype fast, care about accessibility, and use design tools
+            to produce polished UI. I write readable, maintainable code and
+            love learning new libraries and patterns.
+          </p>
+        </div>
+
+        <aside class="panel" aria-labelledby="quick-info">
+          <h4 id="quick-info" style="margin-bottom: 8px">Quick Info</h4>
+          <div class="small-muted">
+            <strong>Email:</strong>
+            <a href="mailto:frythkaa@gmail.com" style="color: inherit; text-decoration: none">frythkaa@gmail.com</a>
+          </div>
+          
+          <div class="small-muted"><strong>Location:</strong> Egypt</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section reveal" aria-labelledby="skills-title">
+      <div class="section-header">
+        <div>
+          <div class="section-title">Skills</div>
+          <div class="section-sub">Organized & measured</div>
+        </div>
+      </div>
+
+      <div class="skills-grid" role="list">
+        <div class="skill-card" role="listitem">
+          <h4 class="text-info">Front-End</h4>
+          <div class="skill-meta">
+            HTML • CSS • Responsive • Bootstrap • Accessibility
+          </div>
+          <div class="skill-bar" aria-hidden><i data-w="100"></i></div>
+        </div>
+
+        <div class="skill-card" role="listitem">
+          <h4 class="text-info">Programming Languages</h4>
+          <div class="skill-meta">
+            JavaScript • Python • Tailwind • Wordpress• DataBase
+          </div>
+          <div class="skill-bar"><i data-w="95"></i></div>
+        </div>
+
+        <div class="skill-card" role="listitem">
+          <h4 class="text-info">Data Structures</h4>
+          <div class="skill-meta">
+            Arrays • Linked Lists • Trees • Sorting • Complexity
+          </div>
+          <div class="skill-bar"><i data-w="80"></i></div>
+        </div>
+
+        <div class="skill-card" role="listitem">
+          <h4 class="text-info">Databases</h4>
+          <div class="skill-meta">MySQL • CRUD</div>
+          <div class="skill-bar"><i data-w="85"></i></div>
+        </div>
+
+        <div class="skill-card" role="listitem">
+          <h4 class="text-info">OOP</h4>
+          <div class="skill-meta">
+            Classes • Inheritance • Encapsulation • Design basics
+          </div>
+          <div class="skill-bar"><i data-w="80"></i></div>
+        </div>
+
+        <div class="skill-card" role="listitem">
+          <h4 class="text-info">Microsoft Office</h4>
+          <div class="skill-meta">Word • Excel • PowerPoint</div>
+          <div class="skill-bar"><i data-w="100"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects-intro" class="py-5 text-center">
+      <div class="container">
+        <div class="row justify-content-center">
+
+          <div class="col-lg-10">
+            <div class="philosophy-badge mb-2">
+              <span>My Creative Philosophy</span>
+            </div>
+
+
+            <div class="section-sub mb-4">clean & Responsive</div>
+
+            <div class="project-description mx-auto mb-5">
+              <p>
+                I blend <span class="accent-color">clean code</span> with <span class="accent-color">meaningful
+                  design</span>
+                to craft interactive<br> journeys that feel intuitive and look stunning on every screen.
+              </p>
+            </div>
+
+            <div class="cta-wrapper">
+              <a href="projects.html" class="btn-explore-modern">
+                Show My Projects<i class="fas fa-arrow-right ms-2"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="section-title text-center mt-5">Services</div>
+      <div class="section-sub text-center">Fast & Clean</div>
+      <div class="services-visual-grid">
+
+        <div class="service-item">
+          <input type="checkbox" id="serv-1" class="toggle-details">
+          <label for="serv-1" class="card-content">
+            <div class="icon-box">
+              <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                <path
+                  d="M4.1 52.8l20-33.1c1-1.6.3-3.7-1.3-4.7s-3.7-.3-4.7 1.3L.8 46.1c-1 1.6-.3 3.7 1.3 4.7.5.3 1.1.5 1.7.5.9-.1 1.9-.6 2.4-1.5zM27 34.6c1.1.2 2.2-.5 2.5-1.5s-.3-2.2-1.3-2.6-2.2.3-2.6 1.3.3 2.2 1.4 2.8zM31 16.1h-4.8c-1.1 0-2 .9-2 2s.9 2 2 2H31c1.1 0 2-.9 2-2s-.9-2-2-2zM56 26.6h4.8c1.1 0 2-.9 2-2s-.9-2-2-2H56c-1.1 0-2 .9-2 2s.9 2 2 2zM51 45.1h-4.8c-1.1 0-2 .9-2 2s.9 2 2 2H51c1.1 0 2-.9 2-2s-.9-2-2-2zM43.1 36.6h4.8c1.1 0 2-.9 2-2s-.9-2-2-2h-4.8c-1.1 0-2 .9-2 2s.9 2 2 2zM39.1 26.6h4.8c1.1 0 2-.9 2-2s-.9-2-2-2h-4.8c-1.1 0-2 .9-2 2s.9 2 2 2zM31 45.1h-4.8c-1.1 0-2 .9-2 2s.9 2 2 2H31c1.1 0 2-.9 2-2s-.9-2-2-2z" />
+              </svg>
+            </div>
+            <h3 class="text-info">Frontend</h3>
+            <div class="details">
+              <p>Modern responsive sites and performance optimizations.</p>
+            </div>
+            <div class="plus-icon">+</div>
+          </label>
+        </div>
+
+        <div class="service-item">
+          <input type="checkbox" id="serv-2" class="toggle-details">
+          <label for="serv-2" class="card-content">
+            <div class="icon-box">
+              <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                <path
+                  d="M49 1H15C7.26 1 1 7.26 1 15V49C1 56.74 7.26 63 15 63H49C56.74 63 63 56.74 63 49V15C63 7.26 56.74 1 49 1ZM61 49C61 55.63 55.63 61 49 61H15C8.37 61 3 55.63 3 49V15C3 8.37 8.37 3 15 3H49C55.63 3 61 8.37 61 15V49Z" />
+                <path
+                  d="M32 15C22.61 15 15 22.61 15 32C15 41.39 22.61 49 32 49C41.39 49 49 41.39 49 32C49 22.61 41.39 15 32 15ZM32 47C23.73 47 17 40.27 17 32C17 23.73 23.73 17 32 17C40.27 17 47 23.73 47 32C47 40.27 40.27 47 32 47Z" />
+                <path d="M33 26H31V38H33V26Z" />
+                <path d="M28 31H36V33H28V31Z" />
+              </svg>
+            </div>
+            <h3 class="text-info">UI / UX</h3>
+            <div class="details">
+              <p>Mockups, icons, and visual polish using PS & AI.</p>
+            </div>
+            <div class="plus-icon">+</div>
+          </label>
+        </div>
+
+        <div class="service-item">
+          <input type="checkbox" id="serv-3" class="toggle-details">
+          <label for="serv-3" class="card-content">
+            <div class="icon-box">
+              <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                <path
+                  d="M54.12 50.88L41.3 38.06A17.9 17.9 0 0044 28c0-9.92-8.08-18-18-18S8 18.08 8 28s8.08 18 18 18c3.6 0 6.94-1.06 9.74-2.88l12.82 12.82c.42.42.98.63 1.54.63s1.12-.21 1.54-.63a2.18 2.18 0 000-3.08zM12 28a14 14 0 1128 0A14 14 0 0112 28z" />
+                <path
+                  d="M52 16c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zM52 24c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zM52 32c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zM60 20c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zM60 28c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z" />
+              </svg>
+            </div>
+            <h3 class="text-info">Logic</h3>
+            <div class="details">
+              <p>Data structures and algorithmic problem solving.</p>
+            </div>
+            <div class="plus-icon">+</div>
+          </label>
+        </div>
+
+        <div class="service-item">
+          <input type="checkbox" id="serv-4" class="toggle-details">
+          <label for="serv-4" class="card-content">
+            <div class="icon-box">
+              <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                <path
+                  d="M32 1C14.88 1 1 14.88 1 32S14.88 63 32 63 63 49.12 63 32 49.12 1 32 1ZM32 61C15.98 61 3 48.02 3 32S15.98 3 32 3 61 15.98 61 32 48.02 61 32 61Z" />
+                <path d="M42 22H22V24H42V22Z" />
+                <path d="M42 30H22V32H42V30Z" />
+                <path d="M34 38H22V40H34V38Z" />
+                <path d="M46 38H44V40H46V38Z" />
+              </svg>
+            </div>
+            <h3 class="text-info">Consulting</h3>
+            <div class="details">
+              <p>Project planning and architecture suggestions.</p>
+            </div>
+            <div class="plus-icon">+</div>
+          </label>
+        </div>
+
+        <div class="service-item">
+          <input type="checkbox" id="serv-5" class="toggle-details">
+          <label for="serv-5" class="card-content">
+            <div class="icon-box">
+              <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                <path
+                  d="M54.12 50.88L41.3 38.06A17.9 17.9 0 0044 28c0-9.92-8.08-18-18-18S8 18.08 8 28s8.08 18 18 18c3.6 0 6.94-1.06 9.74-2.88l12.82 12.82c.42.42.98.63 1.54.63s1.12-.21 1.54-.63a2.18 2.18 0 000-3.08zM12 28a14 14 0 1128 0A14 14 0 0112 28z" />
+                <path
+                  d="M34.33 24L31 34h-.33L27.33 24l-3.33-1c.66.33 1.33.66 2 1s1.33.66 2 1L29 28.66l1.33 4h.33L32 28.66 33 24.66z" />
+              </svg>
+            </div>
+            <h3 class="text-info">Audits</h3>
+            <div class="details">
+              <p>SEO, accessibility and performance quick fixes.</p>
+            </div>
+            <div class="plus-icon">+</div>
+          </label>
+        </div>
+
+        <div class="service-item">
+          <input type="checkbox" id="serv-6" class="toggle-details">
+          <label for="serv-6" class="card-content">
+            <div class="icon-box">
+              <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                <path
+                  d="M12.44 24H5.56l-.28.28c-1.12 1.12-.28 3.1 1.3 3.3l11 11.2a2.38 2.38 0 003.3 0c1.12-1.12 1.12-3.1 0-4.22L13.11 25.11 12.44 24z" />
+                <path
+                  d="M60.44 31.72L49.24 20.52a2.38 2.38 0 00-3.3 0L34.74 31.72l-.28.28c-.8.8-.8 2.2-.28 3.1l11 11.2c1.12 1.12 3.1 1.12 4.22 0l11-11.2c.8-.8.8-2.2.28-3.1h.28z" />
+                <path
+                  d="M42.44 2H35.56l-.28.28c-1.12 1.12-.28 3.1 1.3 3.3l11 11.2a2.38 2.38 0 003.3 0c1.12-1.12 1.12-3.1 0-4.22L43.11 3.11 42.44 2z" />
+              </svg>
+            </div>
+            <h3 class="text-info">Vector</h3>
+            <div class="details">
+              <p>Custom icons and branding illustrations.</p>
+            </div>
+            <div class="plus-icon">+</div>
+          </label>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- MY JOURNEY -->
+    <section id="journey" class="section reveal">
+      <div class="section-header">
+        <div>
+          <div class="section-title mt-5">My Journey</div>
+          <div class="section-sub">Milestones in my development path</div>
+        </div>
+      </div>
+
+      <div class="articles text-center">
+        <div class="article panel completed">
+          <div class="status-tag">Completed</div>
+          <div style="font-size: 24px; margin-bottom: 10px;">🎨</div>
+          <strong>Front-End Mastery</strong>
+          <div class="small-muted">HTML5 • CSS • JS • Tailwind</div>
+          <p style="font-size: 0.85em; margin-top: 10px; color: var(--muted);">Building responsive and interactive user
+            interfaces.</p>
+        </div>
+
+        <div class="article panel current-step">
+          <div class="status-tag active">Currently Learning</div>
+          <div style="font-size: 24px; margin-bottom: 10px;">⚙️</div>
+          <strong>Back-End & Database</strong>
+          <div class="small-muted">Node.js • MySQL • XAMPP • CRUD</div>
+          <p style="font-size: 0.85em; margin-top: 10px; color: var(--muted);">Diving into server-side logic and
+            database management.</p>
+        </div>
+
+        <div class="article panel future">
+          <div class="status-tag">Upcoming</div>
+          <div style="font-size: 24px; margin-bottom: 10px;">🏛️</div>
+          <strong>Data Structures & CS</strong>
+          <div class="small-muted">Stacks • Queues • OOP • Logic</div>
+          <p style="font-size: 0.85em; margin-top: 10px; color: var(--muted);">Strengthening the core logic for high
+            performance.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG / ARTICLES -->
+    <div class="articles text-center ">
+      <div class="article panel">
+        <strong>🧠 Data Structures & Logic</strong>
+        <div class="small-muted">Implementing Stacks, Queues, and Linked Lists.</div>
+      </div>
+
+      <div class="article panel">
+        <strong>🗄️ MySQL & Server Logic</strong>
+        <div class="small-muted">Designing schemas and CRUD operations using XAMPP.</div>
+      </div>
+
+      <div class="article panel">
+        <strong>⚡ Modern UI & Performance</strong>
+        <div class="small-muted">Building scalable layouts with Tailwind and Bootstrap.</div>
+      </div>
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal">
+      <div class="section-header">
+        <div>
+          <div class="section-title mt-5">Contact</div>
+          <div class="section-sub">Let's get in touch</div>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="form panel">
+          <form id="contactForm" onsubmit="submitForm(event)">
+            <label class="small-muted">Your Name</label>
+            <input name="name" placeholder="Full Name" required class="input" />
+
+            <label class="small-muted">Your Email</label>
+            <input name="email" type="email" placeholder="Name@gmail.com" required class="input" />
+
+            <label class="small-muted">Subject</label>
+            <input name="subject" placeholder="Project / Message" class="input" />
+
+            <label class="small-muted">Message</label>
+            <textarea name="message" placeholder="Write a brief message" required class="input"></textarea>
+
+            <div style="
+                  display: flex;
+                  gap: 10px;
+                  align-items: center;
+                  margin-top: 8px;
+                ">
+              <button class="btn" type="submit">Send Message</button>
+              <button class="btn ghost" type="button" onclick="fillFake()">
+                Fill Fake Data
+              </button>
+            </div>
+
+            <small class="small-muted" style="display: block; margin-top: 8px">This is a demo preview — replace with
+              EmailJS / backend to send
+              real messages.</small>
+          </form>
+        </div>
+
+        <aside class="panel" aria-labelledby="contact-info">
+          <h5 id="contact-info" class="text-center">Contact Info</h5>
+          <p class="small-muted">
+            <strong>Email:</strong> frythkaa@gmail.com
+          </p>
+          
+          <p class="small-muted"><strong>Address:</strong> Egypt</p>
+
+          <div style="margin-top: 12px">
+            <h5 class="text-center">Social</h5>
+
+            <div class="row" style="
+                  margin-top: 8px;
+                  display: flex;
+                  gap: 8px;
+                  justify-content: center;
+                ">
+              <a class="pill" href="https://github.com/frythkaa-sys" target="_blank" rel="noopener">GitHub</a>
+              <a class="pill"
+                href="https://www.linkedin.com/in/yara-shaheen-05a327376?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                target="_blank" rel="noopener">LinkedIn</a>
+              <a class="pill"
+                href="https://wa.me/201016025320?text=Hi%20Yara!%20I've%20seen%20your%20impressive%20portfolio%20and%20I'd%20love%20to%20discuss%20a%20project%20together."
+                target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+    <section id="skills" class="section reveal" aria-labelledby="skills-title">
+      <footer class="perfect-footer">
+        <div class="footer-line"></div>
+        <div class="footer-wrap">
+          <p>Designed & Built by <span>Ya Ra</span> &copy; 2026</p>
+        </div>
+        <div class="footer-container">
+          <div class="footer-social-links">
+            <a href="https://github.com/frythkaa-sys" target="_blank" title="GitHub"><i
+                class="fab fa-github me-4"></i></a>
+            <a href="https://www.linkedin.com/in/yara-shaheen-05a327376?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+              target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in me-4"></i></a>
+            <a href="frythkaa@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+      </footer>
+    </section>
+
+
+    </footer>
+  </div>
+  </div>
+  <!--cursor-->
+  <div class="cursor">
+    <div class="cursor-dot"></div>
+  </div>
+
+  <!-- MODAL / LIGHTBOX -->
+  <div id="modal" class="modal" onclick="closeModal(event)" aria-hidden="true">
+    <div class="box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div id="modalContent"></div>
+      <div style="text-align: right; margin-top: 12px">
+        <button class="btn ghost" onclick="closeModal()">Close</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

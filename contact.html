@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Mono&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <div class="wrap">
+        <!-- NAV -->
+        <header class="navbar" id="home">
+            <div class="nav-brand">
+                <a href="index.html" class="nav-logo">y</a>
+                <div class="nav-text">
+                    <strong>Ya Ra</strong>
+                    <span>Front-End Developer</span>
+                </div>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                ☰
+            </button>
+
+            <nav class="nav-links">
+                <a href="index.html" class="active me-3">Home</a>
+                <a href="about.html" class="me-3">About</a>
+                <a href="skills.html" class="me-3">Skills</a>
+                <a href="projects.html" class="me-3">Projects</a>
+                <a href="services.html" class="me-3">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="toggleTheme" aria-pressed="false">
+                    ☀
+                </button>
+            </div>
+        </header>
+
+        <!-- HERO -->
+        <section id="home" class="hero" aria-labelledby="hero-title">
+            <!-- particles canvas -->
+            <canvas id="particles" style="position: absolute; inset: 0; z-index: 0; pointer-events: none"></canvas>
+
+            <div class="panel hero-left reveal" style="z-index: 2">
+                <div class="kicker">Frontend • Design • Data</div>
+                <h1 id="typedHeading" aria-live="polite" style="margin-bottom: 12px">
+                    Hi — I'm <span class="accent">Ya Ra</span>
+                </h1>
+                <p class="lead">
+                    I build fast, accessible front-end interfaces and combine strong
+                    data-structure thinking with polished visuals (Photoshop &
+                    Illustrator). Currently focusing on Front-End & Databases.
+                </p>
+
+                <div class="cta-row">
+                    <a class="btn" href="projects.html">View Projects</a>
+                    <a class="btn ghost" href="#contact">Hire Me</a>
+                </div>
+                <div class="meta">
+                    I reside in Egypt • Available for freelance & remote
+                </div>
+            </div>
+
+            <aside class="panel profile reveal" style="z-index: 2">
+                <div class="profile" role="group" aria-label="Profile">
+                    <div class="avatar" id="avatar" title="Click to replay">
+                        <img src="img/Screenshot (124).png" width="100" height="100" alt="yara Profile Picture" />
+                    </div>
+                    <div style="font-weight: 800; font-size: 18px">Ya Ra</div>
+                    <div class="role small-muted">Front-End Developer</div>
+
+                    <div class="pills" style="margin-top: 10px">
+                        <div class="pill">HTML</div>
+                        <div class="pill">CSS</div>
+                        <div class="pill">JavaScript</div>
+                        <div class="pill">BootStrap</div>
+                        <div class="pill">Tailwind</div>
+                        <div class="pill">Wordpress</div>
+                        <div class="pill">DataBase(Basics)</div>
+                    </div>
+
+                    <div style="margin-top: 14px">
+                        <div style="display: flex; gap: 10px; justify-content: center">
+                            <a class="btn ghost" href="#contact">Contact</a>
+                            <button class="btn" onclick="openModal('quickContact')">
+                                Quick Msg
+                            </button>
+                        </div>
+                        <small class="small-muted" style="display: block; margin-top: 8px">Click avatar to replay hero
+                            animation</small>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <!--cursor-->
+        <div class="cursor">
+            <div class="cursor-dot"></div>
+        </div>
+
+        <section id="skills" class="section reveal" aria-labelledby="skills-title">
+            <section id="contact-perfect" class="py-5">
+                <div class="blob-bg"></div>
+
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <div class="perfect-form-wrapper">
+                                <div class="form-header text-center mb-5">
+                                    <h2 class="display-4 fw-bold">Let's <span class="gradient-text">Connect</span></h2>
+                                    <p class="text-white">Have a project in mind? Let's turn your ideas into reality.
+                                    </p>
+                                </div>
+
+                                <form id="contactForm" class="neo-glass-form" novalidate>
+                                    <div class="row g-4">
+                                        <div class="col-md-6">
+                                            <div class="input-group-custom" id="nameGroup">
+                                                <input type="text" id="userName" required>
+                                                <label>Full Name</label>
+                                                <div class="input-line"></div>
+                                                <small class="error-msg" id="nameError"></small>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <div class="input-group-custom" id="emailGroup">
+                                                <input type="email" id="userEmail" required>
+                                                <label>Email Address</label>
+                                                <div class="input-line"></div>
+                                                <small class="error-msg" id="emailError"></small>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-12">
+                                            <div class="input-group-custom" id="messageGroup">
+                                                <textarea id="userMessage" required rows="4"></textarea>
+                                                <label>Your Message</label>
+                                                <div class="input-line"></div>
+                                                <small class="error-msg" id="messageError"></small>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-12 text-center mt-5">
+                                            <button type="submit" id="submitBtn" class="btn-glow-perfect">
+                                                <span>Send Message</span>
+                                                <i class="fas fa-paper-plane ms-2"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+        <footer class="perfect-footer">
+            <div class="footer-line"></div>
+            <div class="footer-wrap">
+                <p>Designed & Built by <span>Ya Ra</span> &copy; 2026</p>
+            </div>
+            <div class="footer-container">
+                <div class="footer-social-links">
+                    <a href="https://github.com/frythkaa-sys" target="_blank" title="GitHub"><i
+                            class="fab fa-github me-4"></i></a>
+                    <a href="https://www.linkedin.com/in/yara-shaheen-05a327376?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                        target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in me-4"></i></a>
+                    
+                    <a href="frythkaa@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+        </footer>
+        <section id="skills" class="section reveal" aria-labelledby="skills-title">
+            <div class="container text-center my-5 py-4">
+                <a href="index.html" class="home-circle">
+                    <i class="fas fa-chevron-up"></i>
+                    <span class="home-text">BACK TO HOME</span>
+                </a>
+            </div>
+        </section>
+
+
+
+
+        <script src="js/main.js"></script>
+        <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
