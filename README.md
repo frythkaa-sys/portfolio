@@ -19,8 +19,7 @@
 * **Tools:** VS Code, Git, GitHub Pages.
 
 ## 📸 Screenshot
-![Project Screenshot]()
-
+![Project Screenshot](img/YaRa.png)
 ## ⚙️ خطوات التشغيل (Setup)
 لفتح المشروع وتجربته على جهازك الشخصي:
 
